@@ -30,7 +30,9 @@ To write a Python program that generates **Pascal's Triangle** using numbers. Th
 n = int(input())
 
 for i in range(n):
+
     for j in range(n - i - 1):
+    
         print(" ", end=" ")
 
     num = 1
