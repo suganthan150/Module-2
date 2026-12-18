@@ -13,9 +13,11 @@ To write a Python program that defines a function which accepts two values and r
 ## 🧾 Program
 
 def result(a, b):
+
     print(a % b)
 
 a = int(input())
+
 b = int(input())
 
 result(a, b)
