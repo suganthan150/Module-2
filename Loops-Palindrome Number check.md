@@ -22,12 +22,17 @@ temp = num
 rev = 0
 
 while temp > 0:
+
     rev = (10 * rev) + temp % 10
+    
     temp = temp // 10
 
 if rev == num:
+
     print("Palindrome")
+    
 else:
+
     print("Not a Palindrome")
 ## Output
 <img width="1848" height="542" alt="Screenshot 2026-12-18 104853" src="https://github.com/user-attachments/assets/424f6e40-75a3-45f1-b7b6-a38c3a645dea" />
