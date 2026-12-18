@@ -124,6 +124,7 @@ for i in range(n):
 
 ## Sample Output
 (<img width="1845" height="426" alt="Screenshot 2026-12-18 103807" src="https://github.com/user-attachments/assets/63943115-eacf-4418-8fe3-3971be351226" />
+
 ## Result
 Thus, the Python program to generate Pascal's Triangle using looping statements and user input was executed successfully.
 
@@ -164,8 +165,10 @@ if rev == num:
 else:
 
     print("Not a Palindrome")
+    
 ## Output
 <img width="1848" height="542" alt="Screenshot 2026-12-18 104853" src="https://github.com/user-attachments/assets/424f6e40-75a3-45f1-b7b6-a38c3a645dea" />
+
 ## Result
 Thus, the Python program to check whether a given number is a palindrome using a while loop was executed successfully.
 
